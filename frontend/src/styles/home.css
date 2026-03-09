@@ -1,0 +1,254 @@
+body{
+background:#f5f3f1;
+font-family:Segoe UI;
+margin:0;
+}
+
+/* NAVBAR */
+
+.nav-container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:white;
+box-shadow:0 2px 6px rgba(0,0,0,0.05);
+}
+
+.nav-left{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo-circle{
+width:45px;
+height:45px;
+background:#c0392b;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+font-size:20px;
+}
+
+.logo-text{
+color:#c0392b;
+font-size:28px;
+margin:0;
+}
+
+.nav-right{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+/* LOGIN REGISTER BUTTONS */
+
+.nav-right button{
+background:linear-gradient(90deg,#b71c1c,#ff6a00);
+color:white;
+border:none;
+padding:8px 18px;
+border-radius:8px;
+font-size:14px;
+font-weight:500;
+cursor:pointer;
+transition:0.3s;
+}
+
+.nav-right button:hover{
+opacity:0.9;
+}
+
+/* HERO */
+
+.hero{
+margin:30px 40px;
+height:280px;
+background:url("https://images.unsplash.com/photo-1604382354936-07c5d9983bd3");
+background-size:cover;
+background-position:center;
+border-radius:20px;
+display:flex;
+align-items:center;
+padding-left:50px;
+color:white;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(180,40,20,0.7);
+border-radius:20px;
+}
+
+.hero-text{
+position:relative;
+}
+
+.hero h1{
+font-size:48px;
+margin:10px 0;
+}
+
+.hero button{
+background:#ffcc33;
+border:none;
+padding:12px 20px;
+border-radius:10px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* STATS */
+
+.stats{
+display:flex;
+gap:20px;
+padding:20px 40px;
+}
+
+.stat-card{
+flex:1;
+background:white;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 10px rgba(0,0,0,0.08);
+}
+
+.stat-card h2{
+margin:0;
+font-size:30px;
+}
+
+.stat-card p{
+margin-top:6px;
+color:#555;
+}
+
+/* MENU */
+
+.menu{
+padding:40px;
+}
+
+.menu-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.menu-header input{
+padding:10px 15px;
+border-radius:20px;
+border:1px solid #ddd;
+}
+
+/* PIZZA GRID */
+
+.pizza-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+/* PIZZA CARD */
+
+.pizza-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 5px 10px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.pizza-card:hover{
+transform:translateY(-4px);
+}
+
+/* TOP CARD */
+
+.pizza-top{
+height:160px;
+background:linear-gradient(90deg,#b71c1c,#ff6a00);
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+}
+
+.icon{
+font-size:42px;
+}
+
+.tag{
+position:absolute;
+top:15px;
+left:15px;
+background:#ffd54f;
+padding:6px 12px;
+border-radius:20px;
+font-size:12px;
+font-weight:600;
+}
+
+/* BODY */
+
+.pizza-body{
+padding:20px;
+}
+
+.title{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.title h3{
+margin:0;
+}
+
+.pizza-body p{
+color:#555;
+font-size:14px;
+margin:10px 0;
+}
+
+/* FOOTER */
+
+.footer{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:15px;
+}
+
+.price{
+font-weight:bold;
+font-size:18px;
+color:#b71c1c;
+}
+
+.footer button{
+background:linear-gradient(90deg,#b71c1c,#ff6a00);
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.footer button:hover{
+opacity:0.9;
+}

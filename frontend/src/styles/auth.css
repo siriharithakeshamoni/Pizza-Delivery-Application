@@ -1,0 +1,132 @@
+body{
+background:#f6f4f2;
+font-family:'Segoe UI',sans-serif;
+margin:0;
+}
+
+/* AUTH CARD */
+
+.auth-wrapper{
+max-width:420px;
+margin:80px auto;
+padding:35px;
+background:white;
+border-radius:16px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* LOGO */
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:26px;
+font-weight:bold;
+color:#c0392b;
+margin-bottom:25px;
+}
+
+.logo-icon{
+width:40px;
+height:40px;
+background:#c0392b;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+font-size:18px;
+}
+
+/* TITLE */
+
+.auth-title{
+font-size:34px;
+margin-bottom:5px;
+}
+
+.auth-subtitle{
+color:#777;
+margin-bottom:25px;
+}
+
+/* ROLE SELECT */
+
+.role-select{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+.role-btn{
+flex:1;
+padding:12px;
+border-radius:10px;
+border:1px solid #ddd;
+background:white;
+cursor:pointer;
+font-weight:500;
+font-size:14px;
+transition:0.2s;
+}
+
+.role-btn:hover{
+background:#f1f1f1;
+}
+
+.active-role{
+background:#c0392b;
+color:white;
+border:none;
+}
+
+/* INPUT GROUP */
+
+.input-group{
+margin-bottom:18px;
+}
+
+.input-group label{
+display:block;
+margin-bottom:6px;
+font-weight:500;
+}
+
+.input-group input{
+width:100%;
+padding:12px;
+border-radius:10px;
+border:1px solid #ddd;
+font-size:14px;
+outline:none;
+}
+
+/* BUTTON */
+
+.auth-button{
+width:100%;
+padding:13px;
+border:none;
+border-radius:10px;
+background:linear-gradient(90deg,#b71c1c,#ff6a00);
+color:white;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+margin-top:10px;
+}
+
+/* FOOTER */
+
+.auth-footer{
+text-align:center;
+margin-top:20px;
+color:#666;
+}
+
+.auth-footer a{
+color:#c0392b;
+font-weight:600;
+text-decoration:none;
+}
